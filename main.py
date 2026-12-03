@@ -8,6 +8,7 @@ import os
 import sys
 
 OPENING = "Recalculating... no."
+# The device resigns; even the destination has moved out.
 LINE = "I've seen your turns. You're on your own now; the destination has moved out."
 ENTRY = f"{OPENING} {LINE}"
 CAP = 200
